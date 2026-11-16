@@ -1,0 +1,7 @@
+D:\demo\自动脚本\发布\Excel定时保存.pdb
+D:\demo\自动脚本\发布\D3DCompiler_47_cor3.dll
+D:\demo\自动脚本\发布\PenImc_cor3.dll
+D:\demo\自动脚本\发布\PresentationNative_cor3.dll
+D:\demo\自动脚本\发布\vcruntime140_cor3.dll
+D:\demo\自动脚本\发布\wpfgfx_cor3.dll
+D:\demo\自动脚本\发布\Excel定时保存.exe
